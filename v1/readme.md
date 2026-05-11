@@ -1,0 +1,1 @@
+This is first initial version, it has: 4 holes at 90 degrees from each other enabling picking up dvd with two fingers instead of pushing disc down with click mecnahism of central piece, here central piece is just circle, dvd can spin unfortutately.
